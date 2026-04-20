@@ -1,0 +1,4 @@
+INTERNAL MEMO - TechCorp 2026
+1. Remote Work: TechCorp allows employees to work remotely up to 4 days a week. monday and friday,wedneday are mandatory in-office core days.
+2. Budget: The Q3 marketing budget was increased from $4M to $5.5M because of the successful AI RAG Agent campaign launch.
+3. Secret Project: Project 'toilet' is scheduled to release in late 2026. Only Level 4 personnel can access its repository.

@@ -1,0 +1,20 @@
+# Core LangChain libraries
+langchain
+langchain-core
+langchain-community
+
+# Gemini LLM Integration
+langchain-google-genai
+
+# Embeddings (Running locally for free)
+langchain-huggingface
+sentence-transformers
+
+# Local Vector Database
+faiss-cpu
+
+# Document Loaders
+pypdf
+
+# Environment variables
+python-dotenv
